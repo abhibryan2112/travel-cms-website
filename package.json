@@ -1,0 +1,11 @@
+{
+  "name": "phoenix-travels",
+  "version": "1.0.0",
+  "description": "Static site for Phoenix Tours & Travels with Decap CMS",
+  "main": "index.html",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "author": "Antigravity",
+  "license": "ISC"
+}

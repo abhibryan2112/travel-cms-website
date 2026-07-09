@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Phoenix Tours & Travels - Premium Travel Agency in Mumbai offering Domestic and International tour packages.">
+    <title>Phoenix Tours & Travels | Explore the World</title>
+    <!-- Google Fonts: Inter and Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-plane-departure"></i>
+                <span>Phoenix</span> Travels
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#packages">Packages</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#blog">Blog</a>
+                <a href="#contact" class="btn-primary">Book Now</a>
+            </nav>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-up">Discover The World With Phoenix</h1>
+            <p class="fade-up delay-1">Premium domestic and international travel packages tailored just for you. Start your unforgettable journey today.</p>
+            <div class="hero-actions fade-up delay-2">
+                <a href="#packages" class="btn-primary">Explore Packages</a>
+                <a href="#contact" class="btn-secondary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section id="offers" class="offers section-padding">
+        <div class="container">
+            <div class="section-title text-center fade-up">
+                <h2>Special Offers</h2>
+                <p>Don't miss out on our exclusive seasonal deals</p>
+            </div>
+            <div class="offer-grid">
+                <div class="offer-card fade-up">
+                    <div class="offer-content">
+                        <h3>Maldives Honeymoon</h3>
+                        <p>Flat 20% OFF on 5N/6D Package. Flights Included!</p>
+                        <a href="#contact">Claim Offer <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="offer-card fade-up delay-1">
+                    <div class="offer-content">
+                        <h3>Kashmir Paradise</h3>
+                        <p>Buy 1 Get 1 Free on Houseboat Stay. Limited Time.</p>
+                        <a href="#contact">Claim Offer <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center fade-up">
+                <h2>Our Best Packages</h2>
+                <p>Curated experiences for the wanderlust in you</p>
+            </div>
+            
+            <div class="package-filter fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="domestic">Domestic</button>
+                <button class="filter-btn" data-filter="international">International</button>
+            </div>
+
+            <div class="package-grid">
+                <!-- Domestic -->
+                <div class="package-card fade-up" data-category="domestic">
+                    <div class="package-img">
+                        <img src="images/domestic.png" alt="Kerala Backwaters">
+                        <span class="badge">Domestic</span>
+                    </div>
+                    <div class="package-info">
+                        <div class="package-rating">
+                            <i class="fa-solid fa-star"></i> 4.9 (120 reviews)
+                        </div>
+                        <h3>Mesmerizing Kerala</h3>
+                        <p><i class="fa-solid fa-clock"></i> 5 Days / 4 Nights</p>
+                        <div class="package-footer">
+                            <span class="price">₹25,000<span>/person</span></span>
+                            <a href="#contact" class="btn-primary-outline">Book</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- International -->
+                <div class="package-card fade-up delay-1" data-category="international">
+                    <div class="package-img">
+                        <img src="images/international.png" alt="Santorini Greece">
+                        <span class="badge">International</span>
+                    </div>
+                    <div class="package-info">
+                        <div class="package-rating">
+                            <i class="fa-solid fa-star"></i> 5.0 (85 reviews)
+                        </div>
+                        <h3>Greek Isles Getaway</h3>
+                        <p><i class="fa-solid fa-clock"></i> 7 Days / 6 Nights</p>
+                        <div class="package-footer">
+                            <span class="price">₹1,15,000<span>/person</span></span>
+                            <a href="#contact" class="btn-primary-outline">Book</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-title text-center fade-up">
+                <h2>Why Choose Us</h2>
+                <p>We provide comprehensive travel solutions for a hassle-free trip</p>
+            </div>
+            <div class="service-grid">
+                <div class="service-card fade-up">
+                    <div class="service-icon"><i class="fa-solid fa-plane"></i></div>
+                    <h3>Flight Booking</h3>
+                    <p>Get the best deals on domestic and international flights.</p>
+                </div>
+                <div class="service-card fade-up delay-1">
+                    <div class="service-icon"><i class="fa-solid fa-hotel"></i></div>
+                    <h3>Hotel Reservations</h3>
+                    <p>Luxury to budget stays, curated for your comfort.</p>
+                </div>
+                <div class="service-card fade-up delay-2">
+                    <div class="service-icon"><i class="fa-solid fa-passport"></i></div>
+                    <h3>Visa Assistance</h3>
+                    <p>Smooth and fast visa processing for global destinations.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon"><i class="fa-solid fa-car"></i></div>
+                    <h3>Local Transport</h3>
+                    <p>Reliable cabs and coaches at your destination.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center fade-up">
+                <h2>Traveler Stories</h2>
+                <p>What our happy customers say about us</p>
+            </div>
+            <div class="testimonial-slider fade-up">
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"Phoenix Travels arranged an incredible trip to Europe for my family. Everything from flights to hotels was perfectly managed. Highly recommended!"</p>
+                    <div class="client-info">
+                        <img src="https://i.pravatar.cc/150?img=32" alt="Client">
+                        <div>
+                            <h4>Rahul Sharma</h4>
+                            <span>Mumbai, India</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"Our Kerala honeymoon was a dream come true. The houseboat experience was magical. Thank you for the wonderful memories."</p>
+                    <div class="client-info">
+                        <img src="https://i.pravatar.cc/150?img=5" alt="Client">
+                        <div>
+                            <h4>Priya Desai</h4>
+                            <span>Pune, India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog section-padding">
+        <div class="container">
+            <div class="section-title text-center fade-up">
+                <h2>Latest Travel Guides</h2>
+                <p>Get inspired for your next adventure</p>
+            </div>
+            <!-- Blog Posts Container for JS Injection -->
+            <div id="blog-grid" class="blog-grid">
+                <!-- Posts will be loaded here dynamically from Decap CMS JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center fade-up">
+                <h2>Frequently Asked Questions</h2>
+                <p>Got questions? We've got answers.</p>
+            </div>
+            <div class="faq-container fade-up">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do I book a tour package?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can book by filling out the contact form below or reaching out directly via WhatsApp or phone call. Our travel experts will get in touch immediately.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you help with Visa processing?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide end-to-end visa assistance for all major countries including the USA, UK, Schengen countries, and Dubai.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can packages be customized?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! All our packages can be tailor-made to suit your preferences, budget, and travel dates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-wrapper fade-up">
+                <div class="contact-info">
+                    <h2>Ready to explore?</h2>
+                    <p>Contact us to plan your perfect getaway.</p>
+                    <ul class="info-list">
+                        <li><i class="fa-solid fa-location-dot"></i> 101, Horizon Towers, Andheri West, Mumbai, 400053</li>
+                        <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fa-solid fa-envelope"></i> booking@phoenixtravels.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="inquiryForm" name="contact" method="POST" data-netlify="true">
+                        <div class="input-group">
+                            <input type="text" id="name" name="name" required placeholder="Your Name">
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" name="email" required placeholder="Your Email">
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" id="phone" name="phone" required placeholder="Phone Number">
+                        </div>
+                        <div class="input-group">
+                            <select id="destination" name="destination" required>
+                                <option value="" disabled selected>Interested Destination</option>
+                                <option value="Kerala">Kerala</option>
+                                <option value="Goa">Goa</option>
+                                <option value="Kashmir">Kashmir</option>
+                                <option value="Maldives">Maldives</option>
+                                <option value="Europe">Europe</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary w-100">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Phoenix Tours & Travels. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Widget -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
